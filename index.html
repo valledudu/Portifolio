@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <title>Site</title>
+</head>
+<body>
+  <main>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">Apenas um cara tranquilo</div>
+      <nav class="nav-list">
+        <a href="#home">Home</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home">
+      <div class="home-info">
+        <h2>Hello! I'm Eduardo</h2>
+        <span class="home-position">Programador Lindo</span>
+        <span class="home-resume">
+          Graduado em Engenharia de Software, tenho experiência em desenvolvimento Web
+          (HTML, CSS, JS e outros). Faço projetos por passatempo.
+        </span>
+        <button><a href="#contact">Contate-me</a></button>
+      </div>
+      <div class="home-img">
+        <img src="zap.jpeg" alt="Foto de perfil">
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projetos</h2>
+      <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+          <!-- Slide 1 -->
+          <div class="swiper-slide">
+            <div class="project-img">
+              <img src="casacafe.png" alt="Foto de um site">
+            </div>
+            <div class="project-info">
+              <h2>WebSites simples</h2>
+              <p>Criação de websites simples.</p>
+              <a href="Home coffe.html" class="acessar">Acessar</a>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="swiper-slide">
+            <div class="project-img">
+              <img src="casavivendas.png" alt="Foto de uma loja online">
+            </div>
+            <div class="project-info">
+              <h2>E-commerce</h2>
+              <p>Criação de site online de qualquer produto.</p>
+              <a href="vivendas PC/index.html" class="acessar">Acessar</a>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="swiper-slide">
+            <div class="project-img">
+              <img src="./img/sistema.png" alt="Foto de um sistema">
+            </div>
+            <div class="project-info">
+              <h2>Sistemas completos</h2>
+              <p>Criação de sistemas completos desde o back-end até o front-end.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Navegação -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contact">
+      <h2>Contato</h2>
+      <form>
+        <input type="text" placeholder="Digite seu nome" />
+        <input type="email" placeholder="Digite seu e-mail" />
+        <textarea cols="30" rows="10" placeholder="Digite sua mensagem"></textarea>
+        <button>Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+  <!-- Inicialização Swiper -->
+  <script>
+    const swiper = new Swiper('.mySwiper', {
+      loop: true,
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+    });
+  </script>
+</body>
+</html>

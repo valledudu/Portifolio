@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Roboto:wght@100;300;400;500;700;900&family=Source+Sans+Pro:wght@200;300;400;600;700;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  color: #ddd;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(#000, #ddd);
+  display: flex;
+  justify-content: center;
+}
+
+body::-webkit-scrollbar {
+  width: 6px;
+}
+body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: lightgray; 
+}
+
+main {
+  width: 1120px;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 20px;
+  height: 80px;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  background-color: rgba(0, 0, 0, 0);
+  box-shadow: 0 1px 0 #ececec;
+  width: 100%;
+  max-width: 1120px;
+}
+
+.nav-list {
+  display: flex;
+  gap: 30px;
+}
+
+a {
+  cursor: pointer;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* HOME */
+section#home {
+  height: calc(100vh + 80px);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 5px 20px;
+  width: 100%;
+}
+
+.home-info {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: justify;
+}
+
+.home-info button {
+  border: none;
+  width: 150px;
+  padding: 10px;
+  background-color: #a7a6a8;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.9;
+  border-radius: 5px;
+}
+
+.home-info button a {
+  color: #000;
+}
+
+.home-info button:hover {
+  background-color: #7ea2f0;
+}
+
+.home-img {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-img img {
+  width: 200px;
+  height: 200px;
+  animation: float 15s ease-in-out infinite;
+  box-shadow: 0 10px 10px;
+  border-radius: 50%;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+/* PROJECTS */
+section#projects {
+  height: calc(100vh + 80px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+}
+
+.project-img {
+  width: 50%;
+}
+
+.project-img img {
+  box-shadow: 0 1px 2px #0003;
+  object-fit: cover;
+  width: 80%;
+}
+
+.project-info {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+}
+
+/* Swiper */
+.swiper {
+  width: 95vw;
+  height: 500px;
+}
+
+.swiper-slide {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 30px;
+}
+
+/* Setas Swiper */
+.swiper-button-next, 
+.swiper-button-prev {
+  color: #7ea2f0;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px;
+}
+
+/* Paginação */
+.swiper-pagination-bullet-active {
+  background-color: #7ea2f0;
+}
+
+/* CONTACT */
+#contact {
+  height: calc(100vh + 80px);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  width: 100%;
+  padding: 5px 20px;
+}
+
+input, textarea, button {
+  box-shadow: 0 1px 2px #ddd;
+  border: none;
+  padding: 5px;
+  border-radius: 5px;
+  outline: none;
+  resize: none;
+}
+
+#contact form button {
+  background-color: #2f3133;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+#contact form button:hover {
+  background-color: rgb(97, 121, 226);
+}
+
+/* FOOTER */
+footer {
+  box-shadow: 0px -1px 0px 0px #ececec;
+  padding: 50px;
+  text-align: center;
+}
+
+/* Botão acessar */
+a.acessar {
+  display: inline-block;
+  padding: 6px 10px;
+  width: 100px;
+  font-size: 14px;
+  background-color: #f0f0f0;
+  color: #000;
+  border-radius: 5px;
+  text-decoration: none;
+  box-shadow: 0 1px 2px #ddd;
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+a.acessar:hover {
+  background-color: #e0e0e0;
+}
+
+/* RESPONSIVO */
+@media (max-width: 450px) {
+  header { justify-content: center; }
+  .logo { display: none; }
+
+  section#home { flex-direction: column-reverse; justify-content: center; }
+  .home-info, .home-img { width: 100%; padding: 10px; }
+
+  .swiper-slide { flex-direction: column-reverse; gap: 30px; }
+  .project-img { width: 100%; }
+  .project-info { width: 80%; }
+}
